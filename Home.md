@@ -12,7 +12,7 @@ We value our clients; our product is easy to use for the librarians and possibly
 
 On e-mail and texts: "Texts should be reserves for meetup times and locations questions. No code shall be sent via text. All coding related questions should be directly sent through email. All team members shall reply to all electronic communications on the matters of the group project within 10 hours."
 
-On meetings and progress. "The team shall meet twice a week, Thursdays at 8 pm and Mondays at 3 pm. Thursday meetings are reserved for technical development. Monday meetings are reserved for status reports and planning. At the end of the Monday meeting, each team member shall make a promise of what will be completed by the next week. If a team member fails to complete a promise two times, the team shall invoke the Intervention Protocol (see below)."
+On meetings and progress. "Prefers to have an agenda-based meeting. Having lists, objectives, what was accomplished and what needs to be accomplished is something the group finds very important. The more straight forward the meetings are/the better they are recorded, the more at-ease the group feels."
 
 On grades: "The team shall work to achieve an A on every graded deliverable for the project."
 
@@ -22,21 +22,23 @@ On deadlines: "For all testing session deadlines, the team shall meet on Saturda
 
 Scoring: To receive full credit on the charter, teams should list at least 5 operating goals.
 
-Roles and Responsibilities
+## Roles and Responsibilities
 
-This section describes the key roles supporting the project. Teams may define roles according to the tastes and strengths of the team members. While this section need not outline every single role demanded by the project, teams should choose certain individuals or pairs to lead certain aspects of the project. Here are some example roles, though many others are possible.
+Roles:
 
-Architect. A software project is often the assembly of multiple components and technologies. The architect is the person who talks with the multiple component developers to assure that the components may be successfully integrated. The architect sometimes is in charge of technical integration of parts.
+o Time keeper: Nerissa
+To keep us on track and moving forward throughout the sprints and the meetings.
 
-Data Steward. Person who scrapes, assembles, and cleans up all data required by the project.
+o Communicator/Documentation Czar: Jenna
+To bring everyone together, make sure others know what they are responsible for and what they need to do to. Set meetings and make sure others adhere to those times. If there are issues, Jenna will be the first to communicate and facilitate those encounters. Person who performs final assembling and editing of any documentation submitted to Dr. Crenshaw and the Writer's Workshops to assure that writing is coherent, clear, and technically and grammatically correct.
 
-Documentation Czar. Person who performs final assembling and editing of any documentation submitted to Dr. Crenshaw and the Writer's Workshops to assure that writing is coherent, clear, and technically and grammatically correct.
+o Architect: David
+A software project is often the assembly of multiple components and technologies. The architect is the person who talks with the multiple component developers to assure that the components may be successfully integrated. The architect sometimes is in charge of technical integration of parts.
 
-Version Control Monitor. Person who has an expertise in git, monitors check-ins by all team members, and affirms that the master branch is ready and working for pull by Dr. Crenshaw.
+o Monitor Get-Hub/Data Steward: Nerissa
+Will monitor and watch what is being pushed and added to our repository while maintaining the individual branches, keeping our git healthy. In charge of sifting through data and preparing the required data for the analysis. 
 
-Scoring: To receive full credit on the charter, teams should list at least 1 role per team member.
-
-Protocols
+## Protocols
 
 This section should describe how the team may handle challenging and unforeseen technical matters or teamwork issues. Protocols may address what the team should do if their code is not working by a testing session or if two team members are not working together in a positive manner.
 
