@@ -43,10 +43,6 @@ Will monitor and watch what is being pushed and added to our repository while ma
 
 ## Protocols
 
-This section should describe how the team may handle challenging and unforeseen technical matters or teamwork issues. Protocols may address what the team should do if their code is not working by a testing session or if two team members are not working together in a positive manner.
-
-Here are some example protocols:
-
 ### The Check-In Protocol
 
 Before pushing data to the remote git repository's master branch, a team member must:
@@ -56,9 +52,8 @@ Push the feature branch to the remote repository.
 Ask another team member to pull the feature branch and run all test suites. If all test suites pass for the team member, proceed to step 4. Otherwise, fix bugs.
 Locally, merge the feature branch with the master branch. Run all test suites.
 With consent and oversight from the Version Control Monitor, push the merged master branch.
-### The Intervention Protocol
 
-Sometimes, for whatever reason, some team members feel that others are not doing their part to contribute to the project. Sometimes it is because teams are not making expectations clear about the work that needs to be done. Sometimes it is because one team member has a full course load, poor time management, or multiple external commitments.
+### The Intervention Protocol
 
 Team members shall meet once a week to discuss expectations of work. At these meetings, every team member shall make a promise of what is to be done in the following week. Team member promises should be recorded by each team individual, but for clarity, every team member shall record every member's promise. If a team member fails to complete a promise two times, the teams shall:
 
@@ -67,5 +62,3 @@ If the team member successfully completes all remaining promises, then great. Ot
 
 Level Two: Recommend that the team member get assistance with his or her part of the work. All team members are always welcome to see Dr. Crenshaw during office hours or over e-mail to get assistance. The Health Center also offers the Learning Resource Center, giving students guidance on study habits, time management, or group process.
 If, after completing levels one and two, the team member is still failing to complete promises, the team may approach Dr. Crenshaw for help on how to handle the situation.
-
-Scoring. To receive full credit on the charter, teams should list at least 1 protocol
