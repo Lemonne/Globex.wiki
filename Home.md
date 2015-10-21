@@ -29,8 +29,11 @@ Roles:
 o Time keeper: Nerissa
 To keep us on track and moving forward throughout the sprints and the meetings.
 
-o Communicator/Documentation Czar: Jenna
-To bring everyone together, make sure others know what they are responsible for and what they need to do to. Set meetings and make sure others adhere to those times. If there are issues, Jenna will be the first to communicate and facilitate those encounters. Person who performs final assembling and editing of any documentation submitted to Dr. Crenshaw and the Writer's Workshops to assure that writing is coherent, clear, and technically and grammatically correct.
+o Communicator: Jenna
+To bring everyone together, make sure others know what they are responsible for and what they need to do to. Set meetings and make sure others adhere to those times. If there are issues, Jenna will be the first to communicate and facilitate those encounters. 
+
+o Documentation Czar: Shilpa
+Person who performs final assembling and editing of any documentation submitted to Dr. Crenshaw and the Writer's Workshops to assure that writing is coherent, clear, and technically and grammatically correct.
 
 o Architect: David
 A software project is often the assembly of multiple components and technologies. The architect is the person who talks with the multiple component developers to assure that the components may be successfully integrated. The architect sometimes is in charge of technical integration of parts.
@@ -44,7 +47,7 @@ This section should describe how the team may handle challenging and unforeseen 
 
 Here are some example protocols:
 
-The Check-In Protocol
+### The Check-In Protocol
 
 Before pushing data to the remote git repository's master branch, a team member must:
 
@@ -53,7 +56,7 @@ Push the feature branch to the remote repository.
 Ask another team member to pull the feature branch and run all test suites. If all test suites pass for the team member, proceed to step 4. Otherwise, fix bugs.
 Locally, merge the feature branch with the master branch. Run all test suites.
 With consent and oversight from the Version Control Monitor, push the merged master branch.
-The Intervention Protocol
+### The Intervention Protocol
 
 Sometimes, for whatever reason, some team members feel that others are not doing their part to contribute to the project. Sometimes it is because teams are not making expectations clear about the work that needs to be done. Sometimes it is because one team member has a full course load, poor time management, or multiple external commitments.
 
