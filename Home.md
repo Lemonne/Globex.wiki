@@ -1,42 +1,20 @@
-Adapted from materials provided by Pete Rooks.
+## Mission
 
-As they complete their charters, teams are required to consult with the Group Process Assistants. Group Process Assistants provide help to groups to systematically think about their social, task, and procedural needs. Make appointments here. Assistants send a report to Dr. Crenshaw.
+Helping to make our library a better place by illuminating the inconsistencies of course level instruction. 
 
-Mission
+## Values
 
-The mission statement defines what the team will and will not do. It is the team's reason for existence. It should be presented in terms of how it will serve its team members and its clients.
+We value clean code that adheres to carefully-crafted CodingStandards to make it readable and maintainable.
+We value a small, rich feature set that can work to show important details about the use of the library's resources.
+We value our clients; our product is easy to use for the librarians and possibly the Provost.
 
-Good mission statements are powerful, crisp, and easy to connect with. Here are some examples:
+## Operating Strategies
 
-From Levi Strauss & Co, "People love our clothes and trust our company. We will market the most appealing and widely worn casual clothing in the world. We will clothe the world."
-
-From IBM, "Operating a safe and secure government."
-
-From Nike, "To Bring Inspiration and innovation to every athlete in the world."
-
-Scoring: To receive full credit on the charter, teams must include a well-written mission statement.
-
-Values
-
-A statement of values provide the principles that guide the team to accomplishing the mission.
-
-Our code adheres to carefully-crafted CodingStandards to make it readable and maintainable.
-We value a small, rich feature set.
-We value our clients; our products are easy to use for the librarians.
-We value big data.
-Scoring: To receive full credit on the charter, teams must include at least 2 values. All teams must make a statement about their CodingStandards and include a description of CodingStandards used by the team.
-
-Operating Strategies
-
-An operating strategy is an approach that team is going to take in executing its mission. It marks the path that teams shall take in implementing their vision. Operating strategies should be concrete and measurable. This way, team members know precisely what they need to do and they can determine how successfully they are implementing their vision.
-
-Here are some examples:
-
-On e-mail and texts. "All team members shall reply to all electronic communications on the matters of the group project within 18 hours."
+On e-mail and texts: "Texts should be reserves for meetup times and locations questions. No code shall be sent via text. All coding related questions should be directly sent through email. All team members shall reply to all electronic communications on the matters of the group project within 10 hours."
 
 On meetings and progress. "The team shall meet twice a week, Thursdays at 8 pm and Mondays at 3 pm. Thursday meetings are reserved for technical development. Monday meetings are reserved for status reports and planning. At the end of the Monday meeting, each team member shall make a promise of what will be completed by the next week. If a team member fails to complete a promise two times, the team shall invoke the Intervention Protocol (see below)."
 
-On grades. "The team shall work to achieve a B or higher on every graded deliverable for the project."
+On grades: "The team shall work to achieve an A on every graded deliverable for the project."
 
 On the master branch: "The team shall reserve the git master branch for the pristine, working code only."
 
