@@ -4,23 +4,21 @@ Helping to make our library a better place by illuminating the inconsistencies o
 
 ## Values
 
-We value clean code that adheres to carefully-crafted CodingStandards to make it readable and maintainable.
+We value clean code that adheres to carefully-crafted Coding Standards to make it readable and maintainable.
 We value a small, rich feature set that can work to show important details about the use of the library's resources.
-We value our clients; our product is easy to use for the librarians and possibly the Provost.
+We value our clients; our product is easy to use for the librarians and possibly for the Provost.
 
 ## Operating Strategies
 
-On e-mail and texts: "Texts should be reserves for meetup times and locations questions. No code shall be sent via text. All coding related questions should be directly sent through email. All team members shall reply to all electronic communications on the matters of the group project within 10 hours."
+On e-mail and texts: "Texts should be reserved for meetup times and locations questions. No code shall be sent via text. All coding related questions should be directly sent through email. All team members shall reply to all electronic communications on the matters of the group project within 10 hours."
 
 On meetings and progress. "Prefers to have an agenda-based meeting. Having lists, objectives, what was accomplished and what needs to be accomplished is something the group finds very important. The more straight forward the meetings are/the better they are recorded, the more at-ease the group feels."
 
 On grades: "The team shall work to achieve an A on every graded deliverable for the project."
 
-On the master branch: "The team shall reserve the git master branch for the pristine, working code only."
+On the master branch: "The team shall reserve the git master branch for pristine, working code only."
 
-On deadlines: "For all testing session deadlines, the team shall meet on Saturday test and debug."
-
-Scoring: To receive full credit on the charter, teams should list at least 5 operating goals.
+On deadlines: "For all testing session deadlines, the team shall meet on Saturday to test and debug."
 
 ## Roles and Responsibilities
 
