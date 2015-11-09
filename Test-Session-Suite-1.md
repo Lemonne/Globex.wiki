@@ -36,18 +36,19 @@
 
 **Author:** Jenna Phillips
 
-**Name:** Validating the data displayed on the graph and the data in the Google Fusion Table
+**Name:** Validating the data displayed on the graph and the data from the BI Statistics
 
-**Purpose:** to confirm that the data found in the Google Fusion Table matches the data on the graph found on the website, allowing a transparency of data for the user. 
+**Purpose:** to confirm that the data found in the BI Statistics matches the data on the graph found on the website, allowing a transparency of data for the user. 
 
-**Precondition:** must follow the Setup Information listed above and have the Google Fusion Table open and the Website Open as well.
+**Precondition:** must follow the Setup Information listed above
 
 **Steps:**
 
-1. Reload the Google Fusion Page
+1. Reload the webpage
 
-2. Visually assess the data on the Google Fusion Table
+2. Visually assess the data in the image below: #ADD SCREENSHOT OF DATA
 
-3. The data on the table should match the graph below: #Add a screenshot of the graph 
+3. The data on the table should match the graph on the webpage identically 
 
-**Post-condition:** #Add a screenshot of the data table and the graph for comparison
+**Post-condition:** The webpage should have a graph with correct data values.
+f#Add a screenshot of the data table and the graph for comparison
