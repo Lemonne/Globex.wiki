@@ -28,8 +28,7 @@
 
 2. There should be a graph on the webpage identical to this:
 INSERT IMAGE HERE OF GRAPH
-![Graph](https://www.dropbox.com/s/25wojsss6ju5p97/Screen%20Shot%202015-11-08%20at%203.52.53%20PM.png?dl=0)
-[Graph](https://drive.google.com/open?id=0B0aBC4l2qH-dYVZncVk5emRfSXM)
+[Graph](https://www.dropbox.com/s/25wojsss6ju5p97/Screen%20Shot%202015-11-08%20at%203.52.53%20PM.png?dl=0)
 **Post-condition:** The webpage should have a full graph on the main page displaying the data visually.
 
 **Test Case Number:** GLO-1-02
