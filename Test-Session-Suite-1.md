@@ -45,7 +45,8 @@ INSERT IMAGE HERE OF GRAPH
 
 1. Reload the webpage
 
-2. Visually assess the data in the image below: #ADD SCREENSHOT OF DATA
+2. Visually assess the data in the image below:
+[Data](https://drive.google.com/open?id=0B0aBC4l2qH-ddXZMTFNNY2xXYUE)
 
 3. The data on the table should match the graph on the webpage identically 
 
