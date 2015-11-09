@@ -26,7 +26,7 @@
 
 1. Reload the website
 
-2. There should be a graph on the webpage identical to this:
+2. There should be a graph on the webpage identical to this
 Click the link to view the Graph image:
 [Graph](https://www.dropbox.com/s/25wojsss6ju5p97/Screen%20Shot%202015-11-08%20at%203.52.53%20PM.png?dl=0)
 
@@ -49,6 +49,7 @@ Click the link to view the Graph image:
 
 2. Visually assess the data in the image below:
 Click the link to view the data
+[Data](https://www.dropbox.com/s/wi71apve1p8pibg/Screen%20Shot%202015-11-08%20at%203.50.55%20PM.png?dl=0)
 
 
 
