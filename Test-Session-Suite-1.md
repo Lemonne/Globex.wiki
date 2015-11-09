@@ -28,7 +28,7 @@
 
 2. There should be a graph on the webpage identical to this:
 INSERT IMAGE HERE OF GRAPH
-[https://drive.google.com/open?id=0B5Dfx-ZW6k3rVmZ2djhuNzBoYkk]
+[Graph Visualization ](https://drive.google.com/open?id=0B5Dfx-ZW6k3reUZQQ2w5elNpeWs)
 **Post-condition:** The webpage should have a full graph on the main page displaying the data visually.
 
 **Test Case Number:** GLO-1-02
