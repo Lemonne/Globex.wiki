@@ -18,9 +18,9 @@
 
 **Name:** Validating that the graph is properly loaded when the website is deployed.
 
-**Purpose:** to confirm that when the website is deployed there is a graph that is animated to display properly.
+**Purpose:** To confirm that when the website is deployed there is a graph that is animated to display properly.
 
-**Precondition:** must follow the Setup Information listed above and have the Website open.
+**Precondition:** Must follow the Setup Information listed above and have the website open.
 
 **Steps:**
 
@@ -37,7 +37,7 @@ Click the link to view the Graph image:
 
 **Author:** Jenna Phillips
 
-**Name:** Validating the data displayed on the graph and the data from the BI Statistics
+**Name:** Validating the data displayed on the graph and the data from the BI Statistics dataset
 
 **Purpose:** to confirm that the data found in the BI Statistics matches the data on the graph found on the website, allowing a transparency of data for the user. 
 
@@ -51,9 +51,6 @@ Click the link to view the Graph image:
 Click the link to view the data
 [Data](https://www.dropbox.com/s/wi71apve1p8pibg/Screen%20Shot%202015-11-08%20at%203.50.55%20PM.png?dl=0)
 
-
-
 3. The data on the table should match the graph on the webpage identically 
 
 **Post-condition:** The webpage should have a graph with correct data values.
-f#Add a screenshot of the data table and the graph for comparison
