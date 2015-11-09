@@ -27,8 +27,10 @@
 1. Reload the website
 
 2. There should be a graph on the webpage identical to this:
-INSERT IMAGE HERE OF GRAPH
+Click the link to view the Graph image:
 [Graph](https://www.dropbox.com/s/25wojsss6ju5p97/Screen%20Shot%202015-11-08%20at%203.52.53%20PM.png?dl=0)
+
+
 **Post-condition:** The webpage should have a full graph on the main page displaying the data visually.
 
 **Test Case Number:** GLO-1-02
@@ -46,7 +48,9 @@ INSERT IMAGE HERE OF GRAPH
 1. Reload the webpage
 
 2. Visually assess the data in the image below:
-[Data](https://drive.google.com/open?id=0B0aBC4l2qH-ddXZMTFNNY2xXYUE)
+Click the link to view the data
+
+
 
 3. The data on the table should match the graph on the webpage identically 
 
