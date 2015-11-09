@@ -8,7 +8,7 @@
 
 1. Open Google Chrome or an equally sufficient browser
 
-2. Enter this URL: #ADD URL FOR THE HEROKU APP
+2. Enter this URL: https://still-reaches-5536.herokuapp.com/
 
 ### Tests:
 
@@ -28,6 +28,7 @@
 
 2. There should be a graph on the webpage identical to this:
 INSERT IMAGE HERE OF GRAPH
+![](https://drive.google.com/drive/folders/0B5Dfx-ZW6k3rSXE5eXlmNVFFV1k)
 **Post-condition:** The webpage should have a full graph on the main page displaying the data visually.
 
 **Test Case Number:** GLO-1-02
