@@ -4,7 +4,7 @@
 
 **Team Members:** Nerissa Lemon, Shilpa Nanja, Jenna Phillips, and David Rodden
 
-### Setup Information: (Steps for the user to access our website)
+### Setup Information:
 
 1. Open Google Chrome or an equally sufficient browser
 
@@ -30,7 +30,6 @@
 ![Graph](file:///Users/phillipj17/Documents/Screen%20Shot%202015-11-08%20at%203.52.53%20PM.png)
 
 **Post-condition:** The webpage should have a full graph on the main page displaying the data visually.
-
 
 **Test Case Number:** GLO-1-02
 
