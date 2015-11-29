@@ -1,39 +1,47 @@
-# Test Session Suite 2 #
+**Company Name:** Globex 
 
-Company Name: Globex
+**Product Name:** Course Level Enumerator 
 
-Product Name: Course Level Enumerator
+**Team Members:** Nerissa Lemon, Shilpa Nanja, Jenna Phillips, and David Rodden
 
-# Team Members:# Nerissa Lemon, Shilpa Nanja, Jenna Phillips, and David Rodden
+### Setup Information:
 
-## Setup Information
+1. Open Google Chrome or an equally sufficient browser
 
-## Tests
+2. Enter this URL: https://still-reaches-5536.herokuapp.com/
 
-###Test Case Number: GLO-2-01
+### Tests:
 
-Author: Jenna Phillips
+**Test Case Number:** GLO-2-01
 
-Name: A brief English phrase that conveys the essence of the test. For example, "getting data" or "clicking next button."
+**Author:** Jenna Phillips
 
-Purpose: A brief English phrase that conveys the goal of the test. For example, "to affirm that the user can view the public data repository utilized for this product."
+**Name:** 
 
-Precondition: Describe the initial state of the computer and the application before conducting the test.
+**Purpose:** 
 
-Steps:
+**Precondition:** Must follow the Setup Information listed above and have the website open.
 
-Postcondition: Describe the final state of the computer and the application before conducting the test.
+**Steps:**
 
-###Test Case Number: GLO-2-02
+1. Reload the website
 
-Author: Jenna Phillips
 
-Name: A brief English phrase that conveys the essence of the test. For example, "getting data" or "clicking next button."
 
-Purpose: A brief English phrase that conveys the goal of the test. For example, "to affirm that the user can view the public data repository utilized for this product."
+**Post-condition:** 
 
-Precondition: Describe the initial state of the computer and the application before conducting the test.
+**Test Case Number:** GLO-2-02
 
-Steps:
+**Author:** Jenna Phillips
 
-Postcondition: Describe the final state of the computer and the application before conducting the test.
+**Name:** 
+
+**Purpose:** 
+
+**Precondition:** must follow the Setup Information listed above
+
+**Steps:**
+
+1. Reload the webpage
+
+**Post-condition:** 
