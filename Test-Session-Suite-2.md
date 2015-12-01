@@ -27,8 +27,8 @@
 1. Reload the website
 2. Enter into the year field "2013-2014" and hit the "Enter key"
 
-**Post-condition:** The data on the graph should be a visual representation on this data:
-[Data](https://www.dropbox.com/s/aneo6m2qzsu6ll3/Screen%20Shot%202015-11-30%20at%205.47.55%20PM.png?dl=0) 
+**Post-condition:** The data on the graph should be a visual representation on this
+[data](https://www.dropbox.com/s/aneo6m2qzsu6ll3/Screen%20Shot%202015-11-30%20at%205.47.55%20PM.png?dl=0). 
 To check the data values either hover over the bars on the graph OR use the numbering on the side on the graph to determine the values of the bar.
 
 **Test Case Number:** GLO-2-02
