@@ -45,5 +45,5 @@
 2. Enter into the year field "2013-2014" and hit the "Enter key"
 
 **Post-condition:** The data on the graph should be a visual representation of this
-[data](https://www.dropbox.com/s/aneo6m2qzsu6ll3/Screen%20Shot%202015-11-30%20at%205.47.55%20PM.png?dl=0). 
+[data](https://photos-3.dropbox.com/t/2/AAAx9ofx3VgQsUzIMNbo6OZ_lk83stOhJMJdeWQoQFqJ9g/12/219864479/png/32x32/3/1448953200/0/2/Screen%20Shot%202015-11-30%20at%205.47.55%20PM.png/EIO2qqUBGFsgASgB/QCHX--OzMahHktJO-4VPLMUm2S67hiMSzNNMqBaYv1I?size_mode=3&size=1280x960). 
 To check the data values, either hover over the bars on the graph OR use the numbering on the side on the graph to determine the values of the bar.
