@@ -16,19 +16,19 @@
 
 **Author:** Jenna Phillips
 
-**Name:** 
+**Name:** Correctness of Data when changing years
 
-**Purpose:** 
+**Purpose:** To evaluate the accuracy of the Data when you enter in a new year.
 
 **Precondition:** Must follow the Setup Information listed above and have the website open.
 
 **Steps:**
 
 1. Reload the website
+2. Enter into the year field "2013-2014" and hit the "Enter key"
 
-
-
-**Post-condition:** 
+**Post-condition:** The data on the graph should be a visual representation on this data: 
+To check the data values either hover over the bars on the graph OR use the numbering on the side on the graph to determine the values of the bar.
 
 **Test Case Number:** GLO-2-02
 
