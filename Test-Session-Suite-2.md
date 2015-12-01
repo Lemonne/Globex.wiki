@@ -26,7 +26,7 @@
 1. Reload the webpage
 2. Enter the year "2001-2002" and hit "Enter"
 
-**Post-condition:** Originally the first graph should look like this graph. We want to make sure the values of the graph are changing when the year is updated.  Please evaluate that the final graph looks the same as this graph.
+**Post-condition:** Originally the first graph should look like this graph. We want to make sure the values of the graph are changing when the year is updated.  Please evaluate that the final graph looks exactly like this graph.
 
  
 **Test Case Number:** GLO-2-02
