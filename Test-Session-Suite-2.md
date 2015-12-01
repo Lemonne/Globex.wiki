@@ -11,8 +11,25 @@
 2. Enter this URL: https://still-reaches-5536.herokuapp.com/
 
 ### Tests:
-
 **Test Case Number:** GLO-2-01
+
+**Author:** Jenna Phillips
+
+**Name:** Correctness of Graph when changing years
+
+**Purpose:** To evaluate the accuracy of the graph aspect of the website when changing years.
+
+**Precondition:** must follow the Setup Information listed above
+
+**Steps:**
+
+1. Reload the webpage
+2. Enter the year "2001-2002" and hit "Enter"
+
+**Post-condition:** Originally the first graph should look like this graph. We want to make sure the values of the graph are changing when the year is updated.  Please evaluate that the final graph looks the same as this graph.
+
+ 
+**Test Case Number:** GLO-2-02
 
 **Author:** Jenna Phillips
 
@@ -30,19 +47,3 @@
 **Post-condition:** The data on the graph should be a visual representation of this
 [data](https://www.dropbox.com/s/aneo6m2qzsu6ll3/Screen%20Shot%202015-11-30%20at%205.47.55%20PM.png?dl=0). 
 To check the data values, either hover over the bars on the graph OR use the numbering on the side on the graph to determine the values of the bar.
-
-**Test Case Number:** GLO-2-02
-
-**Author:** Jenna Phillips
-
-**Name:** 
-
-**Purpose:** 
-
-**Precondition:** must follow the Setup Information listed above
-
-**Steps:**
-
-1. Reload the webpage
-
-**Post-condition:** 
