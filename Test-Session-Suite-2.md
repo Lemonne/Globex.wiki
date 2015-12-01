@@ -24,9 +24,9 @@
 **Steps:**
 
 1. Reload the webpage
-2. Enter the year "2001-2002" and hit "Enter"
+2. Enter the year "2001-2002" and hit "Submit"
 
-**Post-condition:** Originally the first graph should look like this graph. We want to make sure the values of the graph are changing when the year is updated.  Please evaluate that the final graph looks exactly like this graph.
+**Post-condition:** Originally the first graph should look like this [graph](https://www.dropbox.com/s/tquw7adk7v6rzue/Screen%20Shot%202015-11-08%20at%203.52.53%20PM.png?dl=0). We want to make sure the values of the graph are changing when the year is updated.  Please evaluate that the final graph looks exactly like this graph.
 
  
 **Test Case Number:** GLO-2-02
@@ -42,7 +42,7 @@
 **Steps:**
 
 1. Reload the website
-2. Enter into the year field "2013-2014" and hit the "Enter key"
+2. Enter into the year field "2013-2014" and hit the "Submit"
 
 **Post-condition:** The data on the graph should be a visual representation of this
 [data](https://photos-3.dropbox.com/t/2/AAAx9ofx3VgQsUzIMNbo6OZ_lk83stOhJMJdeWQoQFqJ9g/12/219864479/png/32x32/3/1448953200/0/2/Screen%20Shot%202015-11-30%20at%205.47.55%20PM.png/EIO2qqUBGFsgASgB/QCHX--OzMahHktJO-4VPLMUm2S67hiMSzNNMqBaYv1I?size_mode=3&size=1280x960). 
