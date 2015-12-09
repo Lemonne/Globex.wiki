@@ -47,7 +47,7 @@ Company Name: Globex
 2. Enter into the year field "2013-2014" and hit the "Submit"
 3. Click the right toggle button. 
 4. The year should be 2014-2015.
-5. The graph should look like {NEED SCREENSHOT}
+5. The graph should look like {![](https://gm1.ggpht.com/pOJOGvIV57bz6QIUiWO27HGc_U0zEXgvuA6IrFDjGG_1yZAXrhkFLHmWFpp9FpYMkhCqAmTerZBLsdiopz9TwNTu1rP2iN-wvbNjk7kp6o8kf7SwSMtkxn4Z8OHE3ZmWMCTs6Vgok0U4U1ZZm13Fr4U-3ywFevpFsj1jOu1DMYKY7wYrobgAEJafjCKR6klCFrg-WjHvhl9AbdDWCO_F1L_CW12Oi3YF1pAnOp969WxIPOmEHGzBFNecg4SyjfXRnHdTTtrn-XGKs3WWOD7Tvh7pQitkvtTjwIICzoz0TfEnwFM1wiRqsEl_mDDZbF60bdAEDfnCaOYTUai7IsvcixS720xqASkepfLycvODVO-PLMBy_wiP0kLJoO6VSUDRoiGOJd2g-Ac6cKBwh5iNUJrNOazBVTqBJgpW1Q6SPFCOemXOZI9C9HjLjhNcYDL0iyeGMOEP6zzCjZP3cxfmqxDmhndierSOfcWK1TmIylemQTe8NSJcfaKwfPjBlOQt7e9nMxB5BA3TFtvjyYTbT8vTtUDRHDknXPDumodNi8VFz2Xklvyo44izcTsNtpuyP-aNWeMffstEerW4qx2PVB8thim3ngXBQNeMc05Qs9Sb152wvozrWfFKScEQChJ4RsAXw4uG-0YUTTlAWmhRwkF7KwSQeAXA_qXAtnMn3mnk=w908-h568-l75-ft)NEED SCREENSHOT}
 6. Click the down toggle button twice.
 7. The year should be 2013-2014
 8. The graph should look like {NEED SCREENSHOT}
