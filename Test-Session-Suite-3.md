@@ -26,9 +26,9 @@ Company Name: Globex
 
 1. Reload the webpage
 2. Enter the year "1999-2000" and hit "Enter"
-3. Check the side bar. Affirm that the data there is the same as this image of data. {NEED SCREENSHOT}
+3. Check the side bar. Affirm that the data there is the same as this image of data. ![Graph](http://imgur.com/nTICz9V.png)
 
-**Post-condition:** The website will look like {NEED SCREENSHOT} when on year 1999-2000.
+**Post-condition:** The website will look like ![Graph](http://imgur.com/nTICz9V.png) when on year 1999-2000.
 
 **Test Case Number:** GLO-3-02
 
