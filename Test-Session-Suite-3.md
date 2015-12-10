@@ -16,20 +16,19 @@ Company Name: Globex
 
 **Author:** Jenna Phillips
 
-**Name:** Hover Information
+**Name:** Class Information
 
-**Purpose:** To check what classes are included in the data, for each column when hovering over each column.
+**Purpose:** To check what classes are included in the data, for each year.
 
 **Precondition:** must follow the Setup Information listed above
 
 **Steps:**
 
 1. Reload the webpage
-2. Enter the year "2001-2002" and hit "Submit"
-3. Hover over the column for 300
-4. Check the data for that column and make sure it matches this image of data. {NEED SCREENSHOT}
+2. Enter the year "1999-2000" and hit "Enter"
+3. Check the side bar. Affirm that the data there is the same as this image of data. {NEED SCREENSHOT}
 
-**Post-condition:** The graph will look like {NEED SCREENSHOT} when hovering over the 300 level column
+**Post-condition:** The website will look like {NEED SCREENSHOT} when on year 1999-2000.
 
 **Test Case Number:** GLO-3-02
 
@@ -44,7 +43,7 @@ Company Name: Globex
 **Steps:**
 
 1. Reload the website
-2. Enter into the year field "2004-2005" and hit the "Submit"
+2. Enter into the year field "2004-2005" and hit the "Enter"
 3. Click the right toggle button. 
 4. The year should be 2005-2006.
 5. The graph should look like this ![graph](http://imgur.com/OeMzimL.png)
