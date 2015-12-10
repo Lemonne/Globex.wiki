@@ -49,7 +49,7 @@ Company Name: Globex
 4. The year should be 2005-2006.
 5. The graph should look like this ![graph](http://imgur.com/OeMzimL.png)
 6. Click the down toggle button twice.
-7. The year should be 2003-2004
+7. The year should be 2002-2003
 8. The graph should look like this ![graph](http://imgur.com/CtXSDfb.png)
 
 **Post-condition:** After following the above steps, the user should now have a graph that looks like this ![graph](http://imgur.com/CtXSDfb.png)
