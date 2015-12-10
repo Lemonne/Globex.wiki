@@ -44,12 +44,12 @@ Company Name: Globex
 **Steps:**
 
 1. Reload the website
-2. Enter into the year field "2013-2014" and hit the "Submit"
+2. Enter into the year field "2004-2005" and hit the "Submit"
 3. Click the right toggle button. 
-4. The year should be 2014-2015.
+4. The year should be 2005-2006.
 5. The graph should look like this ![graph](http://imgur.com/OeMzimL.png)
 6. Click the down toggle button twice.
-7. The year should be 2013-2014
+7. The year should be 2003-2004
 8. The graph should look like this ![graph](http://imgur.com/CtXSDfb.png)
 
 **Post-condition:** After following the above steps, the user should now have a graph that looks like this ![graph](http://imgur.com/CtXSDfb.png)
