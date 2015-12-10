@@ -47,9 +47,9 @@ Company Name: Globex
 2. Enter into the year field "2013-2014" and hit the "Submit"
 3. Click the right toggle button. 
 4. The year should be 2014-2015.
-5. The graph should look like this ![graph](http://imgur.com/OeMzimL)
+5. The graph should look like this ![graph](http://imgur.com/OeMzimL.png)
 6. Click the down toggle button twice.
 7. The year should be 2013-2014
-8. The graph should look like this ![graph](http://imgur.com/CtXSDfb)
+8. The graph should look like this ![graph](http://imgur.com/CtXSDfb.png)
 
 **Post-condition:** After following the above steps, the user should now have a graph that looks like {NEED SCREENSHOT}
